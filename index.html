@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Aysel Balayeva — Graphic Designer portfolio showcasing branding, print, and digital design work." />
+    <title>Aysel Balayeva — Graphic Designer</title>
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-cms-data');
+          if (stored) {
+            var data = JSON.parse(stored);
+            if (data.theme) {
+              document.documentElement.setAttribute('data-theme', data.theme);
+              return;
+            }
+          }
+        } catch (e) {}
+        document.documentElement.setAttribute('data-theme', 'light');
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
